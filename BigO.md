@@ -1,4 +1,4 @@
-
+![](http://blog.naver.com/rudtjq5724/221093557109)
 import java.util.Scanner;
 public class BigO {
     public static void main(String[] args) {
