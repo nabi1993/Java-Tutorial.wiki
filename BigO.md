@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 public class BigO {
     public static void main(String[] args) {
@@ -30,6 +31,5 @@ public class BigO {
         return endTime-startTime;
     }
 }
-
 
 
